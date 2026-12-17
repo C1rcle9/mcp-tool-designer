@@ -1,0 +1,8 @@
+{
+  "name": "mcp-tool-definition-builder",
+  "private": true,
+  "description": "用表单生成 MCP 工具定义 JSON",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
